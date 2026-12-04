@@ -28,7 +28,7 @@
     "@testcontainers/postgresql": "^12.2.2",
     "@types/node": "^22.20.7",
     "@types/pg": "^8.23.1",
-    "jose": "^6.2.18",
+    "jose": "^6.2.19",
     "tsx": "^4.23.15",
     "vitest": "^5.1.2"
   }
